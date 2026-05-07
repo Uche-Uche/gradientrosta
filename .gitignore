@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+models/
+test_smoke.csv
+
+# Keep train.csv and test.csv in the repo for reproducibility/submission.
